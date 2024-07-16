@@ -41,6 +41,15 @@ x-mockambo:
 
 **Note:** the response value must match the type expected by the schema (if present)
 
+**Scope:**
+The scope contains the following varialbes:
+* `url`
+* `query`
+* `path`
+* `pathItems`
+* `method`
+* `error`
+
 ## Template
 A Mustache-compatible template.
 
@@ -62,6 +71,14 @@ schema:
         path:
         type: string
 ```
+**Scope:**
+The scope contains the following varialbes:
+* `url`
+* `query`
+* `path`
+* `pathItems`
+* `method`
+* `error`
 
 ## Faker
 An ID of our faker library, as in:
