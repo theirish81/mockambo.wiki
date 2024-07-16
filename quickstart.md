@@ -24,12 +24,12 @@ Run Mockambo using the OpenAPI file:
 
 Windows:
 ```sh
-.\mockambo.exe run petstore.yaml
+.\mockambo.exe run -s petstore.yaml
 ```
 
 *NIX:
 ```sh
-./mockambo run petstore.yaml
+./mockambo run -s petstore.yaml
 ```
 
 The default port is `8080`, but you can change it by using the `-p` command line parameter. If you do, make sure the `servers` match this change.
