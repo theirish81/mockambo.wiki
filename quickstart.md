@@ -39,3 +39,13 @@ The default port is `8080`, but you can change it by using the `-p` command line
 * Windows users may be required to trust the application as it's directly downloaded from the internet
 * *NIX users may be required to change give execution permissions to the `mockambo` file
 * OSX users may be required to give execution authorization to the `mockambo` file
+
+## Executing a request
+If all went as expected, you should see an output like this:
+```sh
+2024/07/16 11:18:21 loading OpenAPI File:  petstore.yaml
+2024/07/16 11:18:21 initializing server on port: 8080
+2024/07/16 11:18:21 starting server
+```
+
+You should now be able to hit the generated URLs. In the case of `petstore.yaml` you may want to hit: `http://localhost:8080/api/v3/pet/123`
