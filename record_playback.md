@@ -21,6 +21,6 @@ recordingPath: /tmp/example
 `recordingPath` will determine where the recordings will be stored. You can use multiple `recordingPath` settings in the same OpenAPI spec. The default value is `recording`
 
 ```yaml
-recordingSignatureScript: "`${method}_${url]`"
+recordingSignatureScript: "`${method}_${url}`"
 ```
 `recordingSignatureScript` is a script that will determine how the recording signature will look like. The signature identifies the recording, like an ID. [Read more about the JavaScript Evaluator](evaluator)
