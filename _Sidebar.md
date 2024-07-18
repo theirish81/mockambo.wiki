@@ -3,3 +3,5 @@
 - [Data generation](data_generation)
 - [Response selector](response_selector)
 - [Validation](validation)
+- [Reverse Proxy](reverse_proxy)
+- [Record/Playback](record_playback)
