@@ -22,11 +22,4 @@ Example:
 
 The function should return an integer.
 
-**Scope:**
-The scope contains the following varialbes:
-* `url`
-* `query`
-* `path`
-* `pathItems`
-* `method`
-* `error`
+**[More information about the JavaScript evaluator](evaluator)**

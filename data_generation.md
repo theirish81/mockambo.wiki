@@ -39,16 +39,7 @@ x-mockambo:
     script: parseInt(pathItems.petId)
 ```
 
-**Note:** the response value must match the type expected by the schema (if present)
-
-**Scope:**
-The scope contains the following varialbes:
-* `url`
-* `query`
-* `path`
-* `pathItems`
-* `method`
-* `error`
+**[More information about the JavaScript evaluator](evaluator)**
 
 ## Template
 A Mustache-compatible template.
@@ -71,14 +62,8 @@ schema:
         path:
         type: string
 ```
-**Scope:**
-The scope contains the following varialbes:
-* `url`
-* `query`
-* `path`
-* `pathItems`
-* `method`
-* `error`
+
+**[More information about the Template evaluator](evaluator)**
 
 ## Faker
 An ID of our faker library, as in:

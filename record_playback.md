@@ -23,4 +23,4 @@ recordingPath: /tmp/example
 ```yaml
 recordingSignatureScript: "`${method}_${url]`"
 ```
-`recordingSignatureScript` is a script that will determine how the recording signature will look like. The signature identifies the recording, like an ID.
+`recordingSignatureScript` is a script that will determine how the recording signature will look like. The signature identifies the recording, like an ID. [Read more about the JavaScript Evaluator](evaluator)
