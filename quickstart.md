@@ -1,11 +1,19 @@
 # Quickstart
 To get the server started at is you will need:
-* To download the [Mockambo binary for your system](https://github.com/theirish81/mockambo/releases)
+* To download the [Mockambo binary for your system](https://github.com/theirish81/mockambo/releases). Once the file is downloaded I recommend you:
+  * rename it to remove the platform from the name
+  * move it to a directory that is part of the global path. In *NIX systems it could be `/usr/local/bin`
 * An OpenAPI 3 Specification file. Download the [default Petstore](https://github.com/OAI/OpenAPI-Specification/blob/main/examples/v3.0/petstore.yaml) or [our version contaioning dynamic elements](https://github.com/theirish81/mockambo/blob/main/test_data/petstore.yaml)
 
-Place both wherever it's convenient to you.
+**Important #1:**
 
-**Important:** regardless of the OpenAPI spec you will use, make sure the `servers` section could meet localhost identification.
+* *NIX users (Linux, OSX...) are required to make the file executable. Ie. `chmod u+x mockambo`
+* Windows users may be required to trust the application as it's directly downloaded from the internet
+* OSX users may be required to give execution authorization to the `mockambo` file
+
+**Important #2:**
+
+regardless of the OpenAPI spec you will use, make sure the `servers` section could meet localhost identification.
 For example, Petstore's server section says:
 ```yaml
 servers:
@@ -24,21 +32,15 @@ Run Mockambo using the OpenAPI file:
 
 Windows:
 ```sh
-.\mockambo.exe run -s petstore.yaml
+mockambo.exe run -s petstore.yaml
 ```
 
 *NIX:
 ```sh
-./mockambo run -s petstore.yaml
+mockambo run -s petstore.yaml
 ```
 
 The default port is `8080`, but you can change it by using the `-p` command line parameter. If you do, make sure the `servers` match this change.
-
-**Important:**
-
-* Windows users may be required to trust the application as it's directly downloaded from the internet
-* *NIX users may be required to change give execution permissions to the `mockambo` file
-* OSX users may be required to give execution authorization to the `mockambo` file
 
 ## Executing a request
 If all went as expected, you should see an output like this:
