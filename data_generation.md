@@ -20,6 +20,7 @@ x-mockambo:
 
 The this setting can be implemented at the top level of the OpenAPI spec or in most sub-branches. Once updated in a sub-branch, this setting will become the default for all requests going down that specific sub-branch.
 
+
 ### Modes
 
 * **script**: it will attempt to execute a `script` string (if present)
@@ -28,6 +29,9 @@ The this setting can be implemented at the top level of the OpenAPI spec or in m
 * **default**: will render the default value (if present)
 * **example**: will render an example value (if present)
 * **schema**: will generate a random value based on the schema
+
+Additionally:
+* **mediaExample**: this will enable examples at the media-type level. This is not part of the default priority list because it leads to very static mocks, but you can activate it by altering `payloadGenerationModes`.
 
 
 ## Script
@@ -88,3 +92,34 @@ x-mockambo:
 
 ## Default, example, schema
 These are the default JSON schema tags.
+
+
+## MediaExample
+It will render the media-type level example as is.
+
+Example:
+```yaml
+content:
+    application/json:
+        x-mockambo:
+            payloadGenerationModes:
+                - mediaExample
+        example:
+            foo: bar
+```
+
+If you, instead, have an `examples` object in your OpenAPI, you can define which example you want to use by setting the `mediaExampleId`
+
+Example:
+```yaml
+content:
+    application/json:
+        x-mockambo:
+            payloadGenerationModes:
+                - mediaExample
+            mediaExampleId: default
+        examples:
+            default:
+                value:
+                foo: bar
+```
