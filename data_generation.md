@@ -53,10 +53,10 @@ Example:
 schema:
     x-mockambo:
         template: |-
-        {
-            "path": "{{path}}",
-            "error": "invalid request"
-        }
+            {
+                "path": "{{path}}",
+                "error": "invalid request"
+            }
     required:
         - error
         - path
