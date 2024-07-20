@@ -108,7 +108,7 @@ content:
             foo: bar
 ```
 
-If you, instead, have an `examples` object in your OpenAPI, you can define which example you want to use by setting the `mediaExampleId`
+If you, instead, have an `examples` object in your OpenAPI, you can define which example you want to use by setting the `mediaExampleSelectorScript`, which should be filled with a JavaScript script that returns a string, representing the ID of the name of the example:
 
 Example:
 ```yaml
@@ -117,9 +117,17 @@ content:
         x-mockambo:
             payloadGenerationModes:
                 - mediaExample
-            mediaExampleId: default
+            mediaExampleSelectorScript: |-
+                if (pathItems.id == '123')
+                    'default'
+                else
+                    'other'
+
         examples:
             default:
                 value:
                 foo: bar
+            other:
+                value:
+                dumb: bell
 ```
