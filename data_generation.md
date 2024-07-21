@@ -126,8 +126,10 @@ content:
         examples:
             default:
                 value:
-                foo: bar
+                    foo: bar
             other:
                 value:
-                dumb: bell
+                    dumb: bell
 ```
+
+Learn more about the [JavaScript evaluator](evaluator).
