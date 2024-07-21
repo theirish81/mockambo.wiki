@@ -24,3 +24,11 @@ recordingPath: /tmp/example
 recordingSignatureScript: "`${method}_${url}`"
 ```
 `recordingSignatureScript` is a script that will determine how the recording signature will look like. The signature identifies the recording, like an ID. [Read more about the JavaScript Evaluator](evaluator)
+
+
+## Invalidation
+In case you need to invalidate a recording without dumping the entire database, perform a request to the given endpoint adding the following header:
+```text
+x-mockambo-invalidate-recording: true
+```
+Mind that the generated signature needs to be identical to the signature of the recording you need to invalidate. The system will then respond with a fresh payload.
