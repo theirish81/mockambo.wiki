@@ -6,3 +6,4 @@
 - [Reverse Proxy](reverse_proxy)
 - [Record/Playback](record_playback)
 - [Evaluator](evaluator)
+- [Merger](merger)
